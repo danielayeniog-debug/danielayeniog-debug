@@ -48,10 +48,6 @@ documenting my growth along the way.
 - Contribute to open-source projects.
 - Use technology to solve real-world problems.
 
-### ⚡ My Philosophy
-
-**Learn. Build. Improve. Repeat.**
-
 ---
 
 
