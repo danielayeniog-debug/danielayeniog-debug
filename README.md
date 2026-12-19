@@ -59,6 +59,22 @@ documenting my growth along the way.
 </p>
 
 
+---
+
+## 📊 GitHub Statistics
+
+![Daniel's GitHub Stats](https://github-stats-extended.vercel.app/api?username=danielayeniog-debug&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=danielayeniog-debug&layout=compact&theme=tokyonight)
+
+---
+
+<p align="center">
+  <b>Learn. Build. Improve. Repeat. 🚀</b>
+</p>
+
 
 <!--
 **danielayeniog-debug/danielayeniog-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
