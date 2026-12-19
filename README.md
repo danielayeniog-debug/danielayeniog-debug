@@ -54,10 +54,6 @@ documenting my growth along the way.
 
 ---
 
-<p align="center">
-  Thanks for visiting my profile!
-</p>
-
 
 ---
 
@@ -71,6 +67,10 @@ documenting my growth along the way.
 
 ---
 
+
+<p align="center">
+  Thanks for visiting my profile!
+</p>
 <p align="center">
   <b>Learn. Build. Improve. Repeat. 🚀</b>
 </p>
